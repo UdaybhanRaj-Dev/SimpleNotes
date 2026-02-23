@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".UpdateActivity">
+
+    <TextView
+        android:id="@+id/editaddnote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginLeft="16dp"
+        android:fontFamily="@font/poppins"
+        android:text="Edit Note"
+        android:textColor="@color/blueD"
+        android:textSize="25sp" />
+    <ImageView
+        android:id="@+id/Editsavebutton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginRight="16dp"
+        android:layout_marginLeft="16dp"
+        android:src="@drawable/outline_check_24"
+        android:layout_marginEnd="6dp"
+        android:layout_alignTop="@+id/editaddnote"
+        />
+    <EditText
+        android:id="@+id/Edittile"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Enter the title"
+        android:layout_below="@+id/editaddnote"
+        android:textSize="20sp"
+        android:background="@drawable/blue_border"
+        android:padding="12dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        android:maxLines="1"
+        android:fontFamily="@font/poppins"
+        />
+    <EditText
+        android:id="@+id/EditContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:hint="Enter the Description"
+        android:gravity="top"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginBottom="20dp"
+        android:layout_below="@+id/Edittile"
+        android:background="@drawable/blue_border"
+        android:textSize="18sp"
+        android:fontFamily="@font/poppins"
+
+
+        />
+</RelativeLayout>
