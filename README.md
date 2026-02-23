@@ -48,11 +48,19 @@ This project was built to practice:
 ---
 ## 📸 Screenshots
 
-### 🏠 Home Screen
-![Home Screen](Screenshots/Home.jpeg)
+<p align="center">
+  <h3> 🏠 Home Screen  </h3>
+  <img src="Screenshots/Home.jpeg" width="250">
+</p>
 
-### ➕ Add Note Screen
-![Add Note](Screenshots/Add.jpeg)
 
-### ✏️ Edit Note Screen
-![Edit Note](Screenshots/Edit.jpeg)
+  <p align="center">
+     <h3>➕ Add Note Screen</h3>
+  <img src="Screenshots/Add.jpeg" width="250">
+  </p>
+  
+
+  <p align="center">
+     <h3>✏️ Edit Note Screen</h3>
+  <img src="Screenshots/Edit.jpeg" width="250">
+</p>
